@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "values": {
-    "diesel": 2.164,
-    "benzina": 1.881,
-    "gpl": 0.842,
-    "metano": 2.111
+    "diesel": 2.161,
+    "benzina": 1.878,
+    "gpl": 0.841,
+    "metano": 2.113
   },
   "source": "https://www.mimit.gov.it/it/prezzo-medio-carburanti/regioni",
   "attribution": "MIMIT - Prezzi medi regionali. https://www.mimit.gov.it/it/note"
